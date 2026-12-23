@@ -1,0 +1,44 @@
+{
+  "id": 733,
+  "title": "회의록 작성이 제일 쉬웠어요: AI 미팅 어시스턴트 '그래놀라(Granola)' 활용기",
+  "date": "2026-03-25",
+  "dateTime": "2026-03-25 15:10:42",
+  "slug": "회의록-작성이-제일-쉬웠어요-ai-미팅-어시스턴트-그",
+  "slugEncoded": "%ed%9a%8c%ec%9d%98%eb%a1%9d-%ec%9e%91%ec%84%b1%ec%9d%b4-%ec%a0%9c%ec%9d%bc-%ec%89%ac%ec%9b%a0%ec%96%b4%ec%9a%94-ai-%eb%af%b8%ed%8c%85-%ec%96%b4%ec%8b%9c%ec%8a%a4%ed%84%b4%ed%8a%b8-%ea%b7%b8",
+  "originalLink": "https://piwalla.com/회의록-작성이-제일-쉬웠어요-ai-미팅-어시스턴트-그/",
+  "categories": [
+    {
+      "name": "AI Tech",
+      "slug": "ai-tech"
+    }
+  ],
+  "tags": [],
+  "thumbnail": "/images/posts/post-733.png",
+  "thumbnailFallbackUrl": "https://piwalla.com/wp-content/uploads/2026/03/그래놀라-AI.png",
+  "excerpt": "회의는 비즈니스의 핵심이지만, 회의가 끝난 뒤 밀려오는 '회의록 정리' 는 우리 모두를 지치게 합니다. 녹음 파일을 다시 듣고, 핵심 내용을 받아쓰고 있으면 정작 중요한 다음 업무를 시작할 에너지가 바닥나기도 하죠. 오늘 파이왈라가 소개해 드릴 그래놀라(Granola) 와 파이...",
+  "readingTime": 3,
+  "charCount": 1271,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. 왜 그냥 녹음기가 아니라 '그래놀라'인가요?"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 대표적인 AI 미팅 툴 비교"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 미팅 어시스턴트 도입 후 변화하는 업무 환경"
+    },
+    {
+      "id": "section-4",
+      "level": 2,
+      "text": "오늘의 파이왈라 인사이트 요약"
+    }
+  ],
+  "contentHtml": "<p>회의는 비즈니스의 핵심이지만, 회의가 끝난 뒤 밀려오는 <strong>'회의록 정리'</strong>는 우리 모두를 지치게 합니다. 녹음 파일을 다시 듣고, 핵심 내용을 받아쓰고 있으면 정작 중요한 다음 업무를 시작할 에너지가 바닥나기도 하죠. 오늘 파이왈라가 소개해 드릴 <strong>그래놀라(Granola)</strong>와 <strong>파이어플라이(Fireflies)</strong>는 이 지루한 과정을 마법처럼 바꿔주는 도구입니다. \"회의는 사람이 하고, 정리는 AI가 하는\" 진정한 생산성 혁명을 경험해 보세요.</p>\n\n<h2 id=\"section-1\" class=\"wp-block-heading piwalla-h2\">1. 왜 그냥 녹음기가 아니라 '그래놀라'인가요?</h2>\n\n<p>기존의 회의록 툴들은 단순히 '받아쓰기'에 집중했습니다. 하지만 그래놀라는 <strong>'의도와 핵심'</strong>을 파악하는 데 더 뛰어납니다. 사용자가 회의 중에 간단히 메모한 텍스트와 대화 내용을 결합하여, 가장 완벽하고 문맥에 맞는 요약본을 만들어 줍니다.</p>\n\n<div class=\"piwalla-highlight-box\"><strong>🔥 파이왈라의 추천 사유: 직관적인 사용자 경험</strong><br>회의 중에 내가 중요하다고 생각하는 부분만 한두 단어로 메모해 보세요. 그래놀라는 그 메모를 바탕으로 대화 속에서 관련 내용을 찾아 상세한 보고서 형태로 재구성해 줍니다. 마치 비서가 곁에서 내 생각을 읽고 정리해 주는 것 같은 느낌을 줍니다.</div>\n\n<h2 id=\"section-2\" class=\"wp-block-heading piwalla-h2\">2. 대표적인 AI 미팅 툴 비교</h2>\n\n<figure class=\"wp-block-table piwalla-table\"><table class=\"has-fixed-layout\"><thead><tr><th>구분 (Tool)</th><th>핵심 기능</th><th>적합한 대상</th></tr></thead><tbody><tr><td><strong>Granola (그래놀라)</strong></td><td>개인 메모 기반 보고서 생성</td><td>기획자, 영업 담당자, 1:1 미팅 잦은 이</td></tr><tr><td><strong>Fireflies (파이어플라이)</strong></td><td>화면 녹화 및 팀 단위 검색 기능</td><td>대규모 조직, 줌(Zoom) 미팅이 많은 팀</td></tr><tr><td><strong>Fathom (패덤)</strong></td><td>하이라이트 영상 클립 생성</td><td>회의 중요 장면을 공유하고 싶은 협업팀</td></tr></tbody></table></figure>\n\n<h2 id=\"section-3\" class=\"wp-block-heading piwalla-h2\">3. 미팅 어시스턴트 도입 후 변화하는 업무 환경</h2>\n\n<ul class=\"wp-block-list\">\n<li><strong>회의 몰입도 향상:</strong> 더 이상 노트북 자판을 두드리며 \"뭐라고 하셨죠?\"라고 되묻지 않아도 됩니다. 대화를 나누는 사람의 눈에 더 집중하세요.</li>\n\n<li><strong>즉각적인 후속 조치(Action Item):</strong> 회의가 끝나자마자 팀원들에게 실행해야 할 작업 목록을 링크 하나로 공유할 수 있습니다.</li>\n\n<li><strong>데이터 자산화:</strong> 과거에 어떤 회의에서 어떤 결론이 났었는지 키워드 하나로 1초 만에 검색할 수 있게 됩니다.</li>\n</ul>\n\n<h2 id=\"section-4\" class=\"wp-block-heading piwalla-h2\">오늘의 파이왈라 인사이트 요약</h2>\n\n<div class=\"piwalla-highlight-box\">\n<ul>\n<li>✔️ <strong>회의의 본질 회복:</strong> 기록하는 수고를 AI에게 넘기고, 사람은 소통과 의사결정이라는 본질에 집중하게 됩니다.</li>\n<li>✔️ <strong>그래놀라의 유연함:</strong> 내 짧은 메모를 완벽한 보고서로 바꿔주는 마법 같은 경험을 제공합니다.</li>\n<li>✔️ <strong>팀 시너지 극대화:</strong> 모든 구성원이 같은 결론을 공유하고 즉시 실행에 옮길 수 있는 시스템을 구축해 보세요.</li>\n</ul>\n\n<p style=\"text-align: center; font-weight: bold; color: #005a66;\">\"파이왈라는 콘텐츠, 마케팅, 제품 영역에 AI를 접목해 실질적인 가치를 창출합니다.\"</p>\n</div>"
+}

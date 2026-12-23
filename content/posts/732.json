@@ -1,0 +1,49 @@
+{
+  "id": 732,
+  "title": "1분 만에 끝내는 프레젠테이션 디자인 자동화, 감마 AI (Gamma) 활용법",
+  "date": "2026-03-24",
+  "dateTime": "2026-03-24 09:40:57",
+  "slug": "1분-만에-끝내는-프레젠테이션-디자인-자동화-ai-발표",
+  "slugEncoded": "1%eb%b6%84-%eb%a7%8c%ec%97%90-%eb%81%9d%eb%82%b4%eb%8a%94-%ed%94%84%eb%a0%88%ec%a0%a0%ed%85%8c%ec%9d%b4%ec%85%98-%eb%94%94%ec%9e%90%ec%9d%b8-%ec%9e%90%eb%8f%99%ed%99%94-ai-%eb%b0%9c%ed%91%9c",
+  "originalLink": "https://piwalla.com/1분-만에-끝내는-프레젠테이션-디자인-자동화-ai-발표/",
+  "categories": [
+    {
+      "name": "AI Tech",
+      "slug": "ai-tech"
+    }
+  ],
+  "tags": [
+    {
+      "name": "감마ai",
+      "slug": "감마ai"
+    }
+  ],
+  "thumbnail": "/images/posts/post-732.png",
+  "thumbnailFallbackUrl": "https://piwalla.com/wp-content/uploads/2026/03/감마ai.png",
+  "excerpt": "발표 자료 하나 만들려면 흰 슬라이드 앞에서 막막함과 싸우고, 폰트 맞추고 이미지 찾느라 정작 중요한 알맹이(내용)는 뒷전이 된 기억, 누구나 있으시죠? 이제 그 무거운 짐을 감마(Gamma) 에게 맡겨보세요. 주제 한 줄만 던져주면 목차 구성부터 디자인 레이아웃, 이미지 배치...",
+  "readingTime": 3,
+  "charCount": 1178,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. '프롬프트-투-데크'의 마법"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 감마 vs 기존 도구 (PPT / Canva)"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 실무 효율을 높이는 감마 활용 전략"
+    },
+    {
+      "id": "section-4",
+      "level": 2,
+      "text": "오늘의 파이왈라 인사이트 요약"
+    }
+  ],
+  "contentHtml": "<p>발표 자료 하나 만들려면 흰 슬라이드 앞에서 막막함과 싸우고, 폰트 맞추고 이미지 찾느라 정작 중요한 알맹이(내용)는 뒷전이 된 기억, 누구나 있으시죠? 이제 그 무거운 짐을 <strong>감마(Gamma)</strong>에게 맡겨보세요. 주제 한 줄만 던져주면 목차 구성부터 디자인 레이아웃, 이미지 배치까지 AI가 단 1분 만에 완성해 줍니다. \"디자인 감각 없어도 전문가처럼\" 보이고 싶은 모든 직장인과 마케터의 필수템입니다.</p>\n\n<h2 id=\"section-1\" class=\"wp-block-heading piwalla-h2\">1. '프롬프트-투-데크'의 마법</h2>\n\n<p>감마의 핵심 기능은 단순합니다. \"친환경 에너지 시장의 미래에 대해 발표 자료를 만들어줘\"라고 입력하면, 관련 있는 이미지들을 자동으로 검색하고, 슬라이드마다 핵심 내용을 깔끔하게 요약해 배치합니다.</p>\n\n<div class=\"piwalla-highlight-box\"><strong>🔥 파이왈라가 감탄한 포인트: 유연한 레이아웃</strong><br>기존 파워포인트는 정해진 규격 안에 텍스트를 끼워 맞춰야 했습니다. 하지만 감마는 웹 기반의 반응형 레이아웃을 사용합니다. 내용을 추가하면 슬라이드가 알아서 길어지고, 카드 형식으로 내용을 배치해 웹사이트를 보는 듯한 세련된 느낌을 줍니다.</div>\n\n<h2 id=\"section-2\" class=\"wp-block-heading piwalla-h2\">2. 감마 vs 기존 도구 (PPT / Canva)</h2>\n\n<figure class=\"wp-block-table piwalla-table\"><table class=\"has-fixed-layout\"><thead><tr><th>비교 항목</th><th>Microsoft PPT</th><th>Gamma (감마)</th></tr></thead><tbody><tr><td>제작 소요 시간</td><td>최소 2~3시간 이상</td><td>단 1분 내외(초안 기준)</td></tr><tr><td>디자인 전문성</td><td>사용자의 숙련도에 좌우됨</td><td>AI가 검증된 템플릿으로 자동 구성</td></tr><tr><td>공유 및 피드백</td><td>파일 전송 / 이메일 공유</td><td>웹 링크 하나로 실시간 공유 및 분석</td></tr></tbody></table></figure>\n\n<h2 id=\"section-3\" class=\"wp-block-heading piwalla-h2\">3. 실무 효율을 높이는 감마 활용 전략</h2>\n\n<ul class=\"wp-block-list\">\n<li><strong>빠른 제안서 초안:</strong> 클라이언트 미팅 직전, 핵심 키워드만 넣고 감마로 초안을 만들어 보세요. 대화의 깊이가 달라집니다.</li>\n\n<li><strong>랜딩 페이지 대용:</strong> 감마로 만든 자료는 웹사이트처럼 보이기 때문에, 간단한 이벤트 페이지나 회사 소개서 대용으로도 훌륭합니다.</li>\n\n<li><strong>AI 에셋 활용:</strong> 감마 내부에서 AI 이미지 생성기를 바로 쓸 수 있습니다. 저작권 걱정 없는 독창적인 이미지를 즉석에서 삽입하세요.</li>\n</ul>\n\n<h2 id=\"section-4\" class=\"wp-block-heading piwalla-h2\">오늘의 파이왈라 인사이트 요약</h2>\n\n<div class=\"piwalla-highlight-box\">\n<ul>\n<li>✔️ <strong>초스피드 시각화:</strong> 텍스트를 가장 빠르고 아름답게 시각화해 주는 현재 최고의 생성형 프레젠테이션 툴입니다.</li>\n<li>✔️ <strong>디자인 스트레스 해소:</strong> 폰트, 정렬, 색상 고민을 멈추고 오직 '전달하고 싶은 가치'에만 초점을 맞추세요.</li>\n<li>✔️ <strong>팀 협업의 혁신:</strong> 팀원들과 실시간으로 댓글을 주고받으며 문서의 완성도를 높여보세요.</li>\n</ul>\n\n<p style=\"text-align: center; font-weight: bold; color: #005a66;\">\"파이왈라는 콘텐츠, 마케팅, 제품 영역에 AI를 접목해 실질적인 가치를 창출합니다.\"</p>\n</div>"
+}

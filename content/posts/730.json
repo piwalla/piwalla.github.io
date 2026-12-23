@@ -1,0 +1,44 @@
+{
+  "id": 730,
+  "title": "구글이 만든 최강의 지식 비서, 내 자료로 학습하는 AI '노트북LM(NotebookLM)'",
+  "date": "2026-03-27",
+  "dateTime": "2026-03-27 16:14:36",
+  "slug": "구글이-만든-최강의-지식-비서-내-자료로-학습하는-ai",
+  "slugEncoded": "%ea%b5%ac%ea%b8%80%ec%9d%b4-%eb%a7%8c%eb%93%a0-%ec%b5%9c%ea%b0%95%ec%9d%98-%ec%a7%80%ec%8b%9d-%eb%b9%84%ec%84%9c-%eb%82%b4-%ec%9e%90%eb%a3%8c%eb%a1%9c-%ed%95%99%ec%8a%b5%ed%95%98%eb%8a%94-ai",
+  "originalLink": "https://piwalla.com/구글이-만든-최강의-지식-비서-내-자료로-학습하는-ai/",
+  "categories": [
+    {
+      "name": "Uncategorized",
+      "slug": "uncategorized"
+    }
+  ],
+  "tags": [],
+  "thumbnail": "/images/posts/post-730.png",
+  "thumbnailFallbackUrl": "https://piwalla.com/wp-content/uploads/2026/03/노트북LM리뷰-2.png",
+  "excerpt": "매일 쏟아지는 PDF 자료, 웹 기사, 기획서들 사이에서 길을 잃고 계시나요? AI가 똑똑하다지만, 정작 내 업무 자료나 비공개 문서를 학습시켜서 답변을 듣기는 번거로운 게 사실이었습니다. 이런 페인포인트를 해결하기 위해 구글이 야심 차게 내놓은 도구가 바로 노트북LM(Note...",
+  "readingTime": 3,
+  "charCount": 1138,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. 노트북LM, 무엇이 다른가요?"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 기획자와 학생에게 추천하는 활용법"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 데이터 보안, 믿어도 될까요?"
+    },
+    {
+      "id": "section-4",
+      "level": 2,
+      "text": "오늘의 파이왈라 인사이트 요약"
+    }
+  ],
+  "contentHtml": "<p>매일 쏟아지는 PDF 자료, 웹 기사, 기획서들 사이에서 길을 잃고 계시나요? AI가 똑똑하다지만, 정작 내 업무 자료나 비공개 문서를 학습시켜서 답변을 듣기는 번거로운 게 사실이었습니다. 이런 페인포인트를 해결하기 위해 구글이 야심 차게 내놓은 도구가 바로 <strong>노트북LM(NotebookLM)</strong>입니다. 단순한 챗봇이 아닙니다. 내가 가진 자료만을 기반으로 질문에 답하고, 인사이트를 뽑아주는 '나만의 똑똑한 지식 비서'죠.</p>\n\n<h2 id=\"section-1\" class=\"wp-block-heading piwalla-h2\">1. 노트북LM, 무엇이 다른가요?</h2>\n\n<p>일반적인 챗GPT는 전 세계의 방대한 데이터를 학습하여 답변합니다. 하지만 노트북LM은 <strong>'사용자가 제공한 자료(Source)'</strong>에만 집중합니다. 즉, 내가 올린 파일의 범위를 벗어난 뚱딴지같은 소리를 하지 않는다는 것이 가장 큰 장점입니다.</p>\n\n<div class=\"piwalla-highlight-box\"><strong>🔥 파이왈라가 꼽은 킬러 기능: 오디오 다이제스트 (Audio Overview)</strong><br>복잡한 텍스트로 된 자료를 올리고 버튼 하나만 누르면, AI가 두 명의 호스트로 변신해 팟캐스트를 하듯 내용을 대화 형식으로 설명해 줍니다. 출퇴근 길에 귀로 들으며 핵심 내용을 파악할 수 있는 놀라운 기능이죠.</div>\n\n<h2 id=\"section-2\" class=\"wp-block-heading piwalla-h2\">2. 기획자와 학생에게 추천하는 활용법</h2>\n\n<figure class=\"wp-block-table piwalla-table\"><table class=\"has-fixed-layout\"><thead><tr><th>대상 (User)</th><th>활용 꿀팁 (Action Plan)</th></tr></thead><tbody><tr><td>비즈니스 기획자</td><td>경쟁사 분석 보고서 수십 장을 업로드하고 \"우리 회사가 벤치마킹할 만한 포인트 5가지\" 질문</td></tr><tr><td>대학생 / 대학원생</td><td>전공 서적이나 논문을 파트별로 업로드 후 시험 예상 문제나 요약본 생성</td></tr><tr><td>콘텐츠 크리에이터</td><td>여러 웹 기사들을 한곳에 모아두고 나만의 새로운 콘텐츠 스토리라인 구성 보조</td></tr></tbody></table></figure>\n\n<h2 id=\"section-3\" class=\"wp-block-heading piwalla-h2\">3. 데이터 보안, 믿어도 될까요?</h2>\n\n<p>구글은 노트북LM에 사용된 데이터가 모델 학습에 사용되지 않는다고 명시하고 있습니다. 기업 사내 문서나 개인적인 자료를 분석할 때도 훨씬 안심하고 사용할 수 있는 환경을 제공하겠다는 의지가 엿보이는 대목입니다.</p>\n\n<h2 id=\"section-4\" class=\"wp-block-heading piwalla-h2\">오늘의 파이왈라 인사이트 요약</h2>\n\n<div class=\"piwalla-highlight-box\">\n<ul>\n<li>✔️ <strong>나만의 맞춤형 AI:</strong> 범용 데이터가 아닌 '내 데이터'에만 반응하는 초밀착형 지식 비서입니다.</li>\n<li>✔️ <strong>압도적인 정리 능력:</strong> 수백 페이지 분량도 1분 만에 목차화하고 핵심 인사이트만 추출합니다.</li>\n<li>✔️ <strong>듣는 즐거움:</strong> 오디오 생성 기능을 통해 죽어있는 활자를 살아있는 정보로 변환해 보세요.</li>\n</ul>\n\n<p style=\"text-align: center; font-weight: bold; color: #005a66;\">\"파이왈라는 콘텐츠, 마케팅, 제품 영역에 AI를 접목해 실질적인 가치를 창출합니다.\"</p>\n</div>"
+}

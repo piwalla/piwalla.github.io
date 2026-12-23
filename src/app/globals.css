@@ -1,0 +1,238 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #F7F5F0;
+  --paper-warm: #EFECE4;
+  --paper-white: #FFFFFF;
+  --ink: #141413;
+  --ink-secondary: #52504B;
+  --ink-muted: #7C7A74;
+  --brand: #005565;
+  --brand-deep: #003B47;
+  --brand-dark: #062127;
+  --hairline: rgba(20, 20, 19, 0.14);
+}
+
+@theme inline {
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-serif: "Newsreader", "Noto Serif KR", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.font-editorial {
+  font-family: "Newsreader", "Noto Serif KR", Georgia, serif;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+.font-mono-meta {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+::selection {
+  background-color: #005565;
+  color: #F7F5F0;
+}
+
+/* =========================================================
+   PiWalla Editorial Prose (Journal / Research Typography)
+   ========================================================= */
+.piwalla-prose {
+  color: #252422;
+  font-size: 1.0625rem;
+  line-height: 1.9;
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+
+.piwalla-prose p {
+  margin-top: 1.35rem;
+  margin-bottom: 1.35rem;
+}
+
+.piwalla-prose strong,
+.piwalla-prose b {
+  color: #141413;
+  font-weight: 700;
+}
+
+.piwalla-prose a {
+  color: #005565;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(0, 85, 101, 0.45);
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.piwalla-prose a:hover {
+  color: #003B47;
+  text-decoration-color: #003B47;
+}
+
+.piwalla-prose h2,
+.piwalla-prose .piwalla-h2 {
+  font-family: "Newsreader", "Noto Serif KR", Georgia, serif;
+  color: #141413;
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  margin-top: 3.5rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(20, 20, 19, 0.18);
+  scroll-margin-top: 6rem;
+}
+
+.piwalla-prose h3,
+.piwalla-prose .piwalla-h3 {
+  font-family: "Newsreader", "Noto Serif KR", Georgia, serif;
+  color: #141413;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  margin-top: 2.5rem;
+  margin-bottom: 0.9rem;
+  padding-left: 0.875rem;
+  border-left: 2px solid #005565;
+  scroll-margin-top: 6rem;
+}
+
+.piwalla-prose ul,
+.piwalla-prose ol {
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  padding-left: 1.4rem;
+}
+
+.piwalla-prose ul {
+  list-style-type: disc;
+}
+
+.piwalla-prose ol {
+  list-style-type: decimal;
+}
+
+.piwalla-prose li {
+  margin-top: 0.55rem;
+  margin-bottom: 0.55rem;
+}
+
+.piwalla-prose li::marker {
+  color: #005565;
+}
+
+.piwalla-prose .piwalla-highlight-box {
+  background-color: #F7F5F0;
+  border-top: 1px solid rgba(20, 20, 19, 0.16);
+  border-bottom: 1px solid rgba(20, 20, 19, 0.16);
+  border-left: 3px solid #005565;
+  padding: 1.5rem 1.75rem;
+  margin: 2.25rem 0;
+  line-height: 1.8;
+}
+
+.piwalla-prose .piwalla-highlight-box ul {
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.piwalla-prose table,
+.piwalla-prose .piwalla-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2.25rem 0;
+  font-size: 0.9375rem;
+  border-top: 1.5px solid #141413;
+  border-bottom: 1.5px solid #141413;
+  display: block;
+  overflow-x: auto;
+}
+
+.piwalla-prose table thead,
+.piwalla-prose table tbody {
+  width: 100%;
+  display: table;
+}
+
+.piwalla-prose table th,
+.piwalla-prose .piwalla-table th {
+  background-color: #F7F5F0;
+  color: #141413;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(20, 20, 19, 0.22);
+  white-space: nowrap;
+}
+
+.piwalla-prose table td,
+.piwalla-prose .piwalla-table td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(20, 20, 19, 0.1);
+  vertical-align: top;
+}
+
+.piwalla-prose table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.piwalla-prose blockquote {
+  border-left: 2px solid #005565;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  margin: 2rem 0;
+  font-family: "Newsreader", "Noto Serif KR", Georgia, serif;
+  color: #3D3B37;
+}
+
+.piwalla-prose iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 2rem 0;
+  border: 1px solid rgba(20, 20, 19, 0.14);
+}
+
+.piwalla-prose img {
+  margin: 2rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.piwalla-prose pre {
+  background-color: #141413;
+  color: #F7F5F0;
+  padding: 1.25rem 1.5rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  margin: 2rem 0;
+}
+
+.piwalla-prose code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.88em;
+}
+
+.piwalla-prose :not(pre) > code {
+  background-color: #EFECE4;
+  color: #005565;
+  padding: 0.15rem 0.4rem;
+}

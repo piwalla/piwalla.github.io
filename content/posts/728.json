@@ -1,0 +1,54 @@
+{
+  "id": 728,
+  "title": "영상 편집의 혁명, 자막부터 컷 편집까지 AI로 1분 만에, 'Vrew(브루)'",
+  "date": "2026-03-23",
+  "dateTime": "2026-03-23 17:36:20",
+  "slug": "영상-편집의-혁명-자막부터-컷-편집까지-ai로-1분-만에-vrew",
+  "slugEncoded": "%ec%98%81%ec%83%81-%ed%8e%b8%ec%a7%91%ec%9d%98-%ed%98%81%eb%aa%85-%ec%9e%90%eb%a7%89%eb%b6%80%ed%84%b0-%ec%bb%b7-%ed%8e%b8%ec%a7%91%ea%b9%8c%ec%a7%80-ai%eb%a1%9c-1%eb%b6%84-%eb%a7%8c%ec%97%90-vrew",
+  "originalLink": "https://piwalla.com/영상-편집의-혁명-자막부터-컷-편집까지-ai로-1분-만에-vrew/",
+  "categories": [
+    {
+      "name": "AI Tech",
+      "slug": "ai-tech"
+    }
+  ],
+  "tags": [
+    {
+      "name": "브루리뷰",
+      "slug": "브루리뷰"
+    }
+  ],
+  "thumbnail": "/images/posts/post-728.png",
+  "thumbnailFallbackUrl": "https://piwalla.com/wp-content/uploads/2026/03/vrew리뷰.png",
+  "excerpt": "유튜브나 숏폼 영상을 만들 때 가장 시간이 많이 걸리고 고단한 작업이 무엇인가요? 아마 십중팔구 '자막 작업' 과 '불필요한 숨소리 깎아내기(컷 편집)' 를 꼽으실 겁니다. 영상 5분짜리를 만드는데 자막만 2~3시간씩 달고 있다 보면 \"내가 지금 영상을 만드는 건지, 타자 연습...",
+  "readingTime": 3,
+  "charCount": 1465,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. \"말하는 대로 자막이 생긴다\" 인공지능 자막 생성"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 워드 치듯 편집하는 '텍스트 기반 컷 편집'"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 텍스트만 넣으면 영상이 뚝딱? 'AI 목소리와 에셋 기능'"
+    },
+    {
+      "id": "section-4",
+      "level": 3,
+      "text": "이런 분들께 적극 추천합니다!"
+    },
+    {
+      "id": "section-5",
+      "level": 2,
+      "text": "오늘의 파이왈라 인사이트 요약"
+    }
+  ],
+  "contentHtml": "<p>유튜브나 숏폼 영상을 만들 때 가장 시간이 많이 걸리고 고단한 작업이 무엇인가요? 아마 십중팔구 <strong>'자막 작업'</strong>과 <strong>'불필요한 숨소리 깎아내기(컷 편집)'</strong>를 꼽으실 겁니다. 영상 5분짜리를 만드는데 자막만 2~3시간씩 달고 있다 보면 \"내가 지금 영상을 만드는 건지, 타자 연습을 하는 건지\" 자괴감이 들 때가 있죠. 오늘 파이왈라가 소개해 드릴 <strong>Vrew(브루)</strong>는 이런 노가다의 시간을 단 1분으로 단축해 주는, 그야말로 영상 제작의 혁명적인 도구입니다.</p>\n\n<h2 id=\"section-1\" class=\"wp-block-heading piwalla-h2\">1. \"말하는 대로 자막이 생긴다\" 인공지능 자막 생성</h2>\n\n<p>Vrew의 가장 강력한 무기는 바로 음성 인식(ASR) 기술을 활용한 <strong>자동 자막 생성</strong>입니다. 영상을 업로드하기만 하면 AI가 영상 속 목소리를 분석해 텍스트 데이터로 변환해 줍니다. 단순히 글자만 써주는 게 아니라, 목소리가 나오는 타이밍에 맞춰 자막 바를 정확히 배치해 주기 때문에 우리는 오타만 살짝 수정하면 작업이 끝납니다.</p>\n\n<div class=\"piwalla-highlight-box\"><strong>🔥 파이왈라의 실무 팁:</strong><br>Vrew는 한국어뿐만 아니라 영어, 일본어 등 다국어 번역 자막도 지원합니다. 국내용으로 만든 영상을 클릭 몇 번으로 글로벌용 숏폼으로 변환해 보세요. 시장의 크기가 수십 배로 커지는 마법을 경험하게 됩니다.</div>\n\n<h2 id=\"section-2\" class=\"wp-block-heading piwalla-h2\">2. 워드 치듯 편집하는 '텍스트 기반 컷 편집'</h2>\n\n<p>초보 편집자들이 가장 어려워하는 게 타임라인의 파형을 보며 가위질하는 것입니다. Vrew는 이 과정을 완전히 뒤집었습니다. 영상을 불러오면 대본 형태로 텍스트가 나열되는데, 여기서 <strong>'삭제' 키를 누르면 해당 구간의 영상이 실제로 잘려나갑니다.</strong></p>\n\n<figure class=\"wp-block-table piwalla-table\"><table class=\"has-fixed-layout\"><thead><tr><th>기존 방식</th><th>Vrew 방식</th></tr></thead><tbody><tr><td>미세한 파형을 보며 일일이 컷트</td><td>문장이나 단어를 선택해서 삭제</td></tr><tr><td>무음 구간을 찾아 직접 제거</td><td>'무음 구간 줄이기' 버튼 클릭 한 번으로 끝</td></tr><tr><td>수동 자막 타이핑 및 싱크 조절</td><td>AI가 받아쓴 텍스트 자동 매칭</td></tr></tbody></table></figure>\n\n<h2 id=\"section-3\" class=\"wp-block-heading piwalla-h2\">3. 텍스트만 넣으면 영상이 뚝딱? 'AI 목소리와 에셋 기능'</h2>\n\n<p>최근 Vrew는 단순 편집 툴을 넘어 <strong>AI 콘텐츠 생성기</strong>로 진화했습니다. 내가 직접 촬영한 영상이 없어도 괜찮습니다. 주제나 대본만 입력하면 AI가 그에 어울리는 배경 이미지, 비디오 클립, 그리고 자연스러운 AI 성우 목소리까지 매칭하여 순식간에 완성된 영상을 만들어 줍니다.</p>\n\n<h3 id=\"section-4\" class=\"wp-block-heading piwalla-h3\">이런 분들께 적극 추천합니다!</h3>\n\n<ul class=\"wp-block-list\">\n<li>얼굴 노출 없이 정보 전달형 유튜브 채널을 운영하고 싶은 분</li>\n\n<li>쇼핑몰 제품 홍보 영상을 매일 대량으로 제작해야 하는 마케터</li>\n\n<li>강의 영상의 자막 작업 시간을 혁신적으로 줄이고 싶은 강사님</li>\n</ul>\n\n<h2 id=\"section-5\" class=\"wp-block-heading piwalla-h2\">오늘의 파이왈라 인사이트 요약</h2>\n\n<div class=\"piwalla-highlight-box\">\n<ul>\n<li>✔️ <strong>시간은 곧 돈입니다:</strong> 자막 작업에 쏟던 그 에너지를 기획과 아이디어 구상에 집중하게 해주는 도구입니다.</li>\n<li>✔️ <strong>누구나 편집자가 됩니다:</strong> 복잡한 프리미어 프로나 파이널 컷을 몰라도 문서 편집하듯 영상을 만들 수 있습니다.</li>\n<li>✔️ <strong>AI 에이전트의 활용:</strong> AI 목소리와 자동 에셋 매칭 기능을 활용해 콘텐츠 생산량을 10배 이상 끌어올려 보세요.</li>\n</ul>\n<p style=\"text-align: center; font-weight: bold; color: #005a66;\">\"파이왈라는 콘텐츠, 마케팅, 제품 영역에 AI를 접목해 실질적인 가치를 창출합니다.\"</p>\n</div>"
+}

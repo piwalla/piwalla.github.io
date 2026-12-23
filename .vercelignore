@@ -1,0 +1,6 @@
+piwalla.WordPress.*.xml
+video/
+office/
+node_modules
+.next
+.git
