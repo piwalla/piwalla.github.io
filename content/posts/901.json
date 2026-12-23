@@ -1,0 +1,84 @@
+{
+  "id": 901,
+  "title": "GPT-6.3 아스트라와 오퍼스 5.6, 연말에 뭘 써야 본전일까?",
+  "date": "2026-12-23",
+  "dateTime": "2026-12-23 09:00:00",
+  "slug": "gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide",
+  "slugEncoded": "gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide",
+  "originalLink": "https://piwalla.com/gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide/",
+  "categories": [
+    {
+      "slug": "ai-tech",
+      "name": "AI Tech"
+    }
+  ],
+  "tags": [
+    {
+      "slug": "gpt-6-3-astra",
+      "name": "GPT-6.3 아스트라"
+    },
+    {
+      "slug": "claude-opus-5-6",
+      "name": "클로드 오퍼스 5.6"
+    },
+    {
+      "slug": "ai-pricing",
+      "name": "AI 요금 비교"
+    },
+    {
+      "slug": "ai-benchmarks",
+      "name": "AI 벤치마크"
+    }
+  ],
+  "thumbnail": "/images/blog/cards/gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide/cover.png",
+  "thumbnailFallbackUrl": "",
+  "excerpt": "2026년 12월 출시된 GPT-6.3 아스트라와 클로드 오퍼스 5.6의 API 요금, 독립 평가 점수, 연말 사용량 혜택을 정리했습니다. 구독자와 개발자가 예산 낭비 없이 모델을 나눠 쓰는 기준을 알려 드립니다.",
+  "readingTime": 6,
+  "charCount": 4291,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. 요금과 기본 특징은 어떻게 다른가"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 독립 벤치마크 점수와 작업당 비용 비교"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 연말 사용량 혜택과 시차별 마감 시각"
+    },
+    {
+      "id": "section-4",
+      "level": 2,
+      "text": "4. 전환 전에 반드시 확인해야 할 제한 사항"
+    },
+    {
+      "id": "section-5",
+      "level": 2,
+      "text": "5. 구독자와 개발자의 연말 활용 3단계"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "클로드 연말 2배 사용량 혜택은 API나 무료 계정에도 적용되나요?",
+      "answer": "아니요. 무료 요금제와 API, 사용량 크레딧, 서드파티 클라우드(Bedrock·Google Cloud·Foundry), 사용량 기반·HIPAA·공공기관 Enterprise는 제외됩니다. 2026년 12월 21일 오전 10시(PT, 한국 시간 12월 22일 오전 3시) 이전에 생성된 Pro·Max·Ultra·Team·좌석 기반 Enterprise에만 적용됩니다."
+    },
+    {
+      "question": "클로드 1회용 초기화권은 자동으로 적용되나요?",
+      "answer": "자동 적용되지 않습니다. 한국 시간 12월 25일 오후 4시 59분(미국 태평양 시간 12월 24일 오후 11시 59분) 전에 설정(Settings)의 사용량(Usage) 화면에서 직접 눌러야 하며, 기한을 넘기면 소멸합니다."
+    },
+    {
+      "question": "공시 단가가 절반인 오퍼스 5.6이 왜 Max 설정에서 더 비싼가요?",
+      "answer": "Artificial Analysis 종합 지능 지수 v5.1 기준 오퍼스 5.6 Max는 65점을 얻는 동안 작업당 평균 $11.56의 토큰을 써서 아스트라 Max(61점, $8.06)보다 비용이 높습니다. 같은 61점 구간에서는 오퍼스 5.6 High가 작업당 $2.20으로 훨씬 저렴하므로 기본 강도를 조절하는 편이 유리합니다."
+    },
+    {
+      "question": "GPT-6.3 아스트라 API에서 272K 토큰을 넘기면 초과분만 할증되나요?",
+      "answer": "아니요. OpenAI 공식 모델 문서 기준으로 입력이 272K 토큰을 넘으면 초과분만이 아니라 해당 요청의 입력($16)·캐시 읽기($0.80)·출력($60) 전체에 긴 문맥 요금이 적용됩니다."
+    }
+  ],
+  "contentHtml": "<p>2026년 12월 기준, OpenAI의 GPT-6.3 아스트라와 앤스로픽의 클로드 오퍼스 5.6이 열흘 간격으로 출시됐습니다.</p><p>API 단가와 월 구독료, 연말 사용량 혜택이 크게 달라 구독을 유지하거나 API를 바꾸기 전에 기준부터 짚어볼 때입니다.</p><aside class=\"yd-summary\"><strong>핵심 3줄 요약 (2026년 12월 기준)</strong><ul><li>기본 API 단가는 오퍼스 5.6($4/$20)이 아스트라($8/$40)의 절반이지만, Max 설정의 작업당 비용은 오퍼스($11.56)가 더 높습니다.</li><li>클로드 유료 구독(Pro $20·Max $100·Ultra $200)은 한국 시간 2027년 1월 4일 오전 9시까지 2배 혜택을 주고, 초기화권은 12월 25일 오후 4시 59분에 만료됩니다.</li><li>음성·영상 직접 이해와 과학 계산, 장시간 지속 작업은 아스트라가 유리하고, 종합 지능 61점 구간 가성비는 오퍼스 5.6 High($2.20)가 앞섭니다.</li><li><a href=\"https://www.vals.ai/\" target=\"_blank\" rel=\"noopener noreferrer\">Vals AI — Terminal-Bench Independent Evaluation</a></li></ul></aside><h2 id=\"section-1\" class=\"piwalla-h2\">1. 요금과 기본 특징은 어떻게 다른가</h2><p>두 모델 모두 100만 토큰급 긴 문맥과 최대 128K 출력을 지원합니다.</p><p>다만 월 구독료와 토큰당 공시 단가, 긴 문맥 과금 규칙, 멀티모달 범위가 뚜렷하게 갈립니다.</p><table><thead><tr><th>비교 항목</th><th>GPT-6.3 아스트라</th><th>클로드 오퍼스 5.6</th></tr></thead><tbody><tr><td>출시일 · API ID</td><td>2026년 12월 11일 · <code>gpt-6.3-astra</code></td><td>2026년 12월 21일 · <code>claude-opus-5-6</code></td></tr><tr><td>개인·팀 월 구독료</td><td>Plus $20 · Pro $200</td><td>Pro $20 · Max $100 · Ultra $200</td></tr><tr><td>기본 API 단가 (입력/출력)</td><td>$8 / $40 (100만 토큰, 272K 이하)</td><td>$4 / $20 (100만 토큰, 1M 전체 동일)</td></tr><tr><td>캐시 읽기 단가</td><td>$0.40 (272K 초과 시 $0.80)</td><td>$0.20 (전 구간 동일)</td></tr><tr><td>긴 문맥 할증</td><td>272K 토큰 초과 시 전체 요청 $16 / $60</td><td>별도 할증 없음 (1M까지 동일 단가)</td></tr><tr><td>고유 입력 · 실행 기능</td><td>음성·영상 직접 이해, 최대 24시간 지속 작업 모드</td><td>적응형 사고 상시 적용, 3D 제작 · 컴퓨터 사용</td></tr><tr><td>구독 사용량 변화</td><td>Plus·Pro·Business 기본 포함량 약 3배 (상시)</td><td>유료 구독 연말 2배 혜택 (기한 한정)</td></tr></tbody></table>\n\n<figure class=\"wp-block-image aligncenter size-full\"><img src=\"/images/blog/cards/gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide/card-01-table.png\" loading=\"lazy\" alt=\"GPT-6.3 아스트라와 클로드 오퍼스 5.6의 API 단가, 61점 구간 가성비, 멀티모달, 연말 혜택 비교 요약 카드\" /><figcaption class=\"wp-element-caption\">요약 카드 1 · 어느 모델이 내 업무와 예산에 맞을까?</figcaption></figure><p>OpenAI API 공식 모델 문서 기준으로 아스트라는 입력이 272K 토큰을 넘으면 입력·출력·캐시 전체에 높은 단가가 붙습니다.</p><p>반면 오퍼스 5.6은 100만 토큰 전체에 같은 단가를 적용하므로, 긴 저장소나 대형 문서를 자주 올릴 때 계산이 단순합니다.</p><p>월 $20 구독료(ChatGPT Plus·클로드 Pro) 기준으로 보면, 작업당 $2.20인 오퍼스 5.6 High 작업을 월 10건 이상 돌릴 때부터 구독제가 API 종량제보다 유리해집니다.</p><h2 id=\"section-2\" class=\"piwalla-h2\">2. 독립 벤치마크 점수와 작업당 비용 비교</h2><p>각 회사의 홍보표만 보면 자사 모델이 유리한 항목이 앞에 놓이기 마련입니다.</p><p>Artificial Analysis 종합 지능 지수 v5.1과 ARC Prize 재단의 독립 검증 결과를 등급별로 맞춰 비교했습니다.</p><table><thead><tr><th>평가 항목 (출처 · 설정)</th><th>GPT-6.3 아스트라</th><th>클로드 오퍼스 5.6</th></tr></thead><tbody><tr><td>AA 종합 지능 지수 v5.1 (Max)</td><td>61점 · 작업당 $8.06</td><td>65점 · 작업당 $11.56</td></tr><tr><td>AA 종합 지능 지수 v5.1 (High)</td><td>별도 미공개</td><td>61점 · 작업당 $2.20</td></tr><tr><td>AA 종합 지능 지수 v5.1 (Low)</td><td>39점 · 작업당 $0.41</td><td>별도 미공개</td></tr><tr><td>Terminal-Bench 4.1 코딩 (AA · Max)</td><td>66.2%</td><td>73.2%</td></tr><tr><td>Terminal-Bench-Science 0.1 (AA · Max)</td><td>82.9%</td><td>77.6%</td></tr><tr><td>ARC-AGI-3 표준 하네스 (ARC Prize)</td><td>83.0% (Max)</td><td>81.4% (Max) · 86.6% (Xhigh)</td></tr><tr><td>ARC-AGI-3 어댑터 하네스 (ARC Prize)</td><td>100.0% (Max)</td><td>100.0% (Max)</td></tr></tbody></table><p>눈여겨볼 대목은 공시 단가가 절반인 오퍼스 5.6이 Max 설정에서는 작업당 평균 비용이 $11.56으로 아스트라($8.06)보다 비싸다는 점입니다.</p><p>추론 깊이를 한 단계 낮춘 High 설정에서는 오퍼스 5.6이 아스트라 Max와 같은 61점을 작업당 $2.20에 끝냅니다.</p><p>ARC-AGI-3의 어댑터 하네스(요청 사이 추론 상태를 유지하는 전용 평가 틀) 100% 기록은 표준 하네스 점수와 구분해 읽어야 합니다.</p><p>Terminal-Bench 4.1도 Vals AI 환경에서는 아스트라(71.7%)가 오퍼스 5.6(67.2%)을 앞서, 실제 업무 환경에 가까운 시험이 우선입니다.</p><p>한편 음성·영상 직접 이해처럼 오퍼스 5.6이 받지 못하는 입력은 점수표 밖의 선택 기준으로 작용합니다.</p><h2 id=\"section-3\" class=\"piwalla-h2\">3. 연말 사용량 혜택과 시차별 마감 시각</h2><p>앤스로픽의 연말 2배 사용량 혜택은 5시간 및 주간 한도 소진 속도를 절반으로 낮춰 주며, 주요 기한은 아래와 같습니다.</p><ul><li><strong>2배 혜택 기간</strong>: 2026년 12월 22일 오전 4시 ~ 2027년 1월 4일 오전 9시 (한국 시간, PT 기준 12월 21일 11시 ~ 1월 3일 16시)</li><li><strong>적용 대상</strong>: 2026년 12월 22일 오전 3시(한국 시간) 이전 생성된 Pro·Max·Ultra·Team·좌석 기반 Enterprise</li><li><strong>제외 항목</strong>: 무료 요금제, API, 사용량 크레딧, 서드파티 클라우드(Bedrock·Google Cloud·Foundry), 공공·HIPAA Enterprise</li><li><strong>1회용 초기화권 마감</strong>: 2026년 12월 25일 오후 4시 59분(한국 시간) 전까지 설정(Settings)의 사용량(Usage) 화면에서 직접 실행</li></ul><p>OpenAI는 기한 있는 연말 행사 대신 Plus·Pro·Business 요금제의 GPT-6.3 아스트라 기본 포함 사용량을 GPT-6.2 대비 약 3배로 상시 늘렸습니다.</p><p>다만 이 3배 확대는 표준(Standard) 속도 이용 시 적용되며, Edu·Enterprise·API·별도 크레딧 결제는 제외됩니다.</p><h2 id=\"section-4\" class=\"piwalla-h2\">4. 전환 전에 반드시 확인해야 할 제한 사항</h2><p>두 모델 모두 성능이 올라간 만큼 각사 공식 문서에 명시된 보안 장치와 데이터 정책도 더 깐깐해졌습니다.</p><aside class=\"yd-callout\"><strong>주의할 제한과 숨은 비용</strong><p>앤스로픽 공식 발표 기준으로 오퍼스 5.6은 생물·보안·암호학·모델 사전학습 관련 요청을 이전 모델로 자동 우회합니다.</p><p>오퍼스 5.6 API는 30일 데이터 보관 조건이 기본 적용되며, 무보관 예외 승인이 없으면 400 오류가 납니다.</p><p>OpenAI API 모델 문서 기준으로 GPT-6.3 아스트라는 입력이 272K를 넘으면 전체 요청이 $16/$60 긴 문맥 요금으로 계산됩니다.</p><p>지속 작업 모드에서는 자동 실행 시간이 긴 만큼 도구 권한과 월 예산 상한을 먼저 묶어 두세요.</p></aside><p>특히 오퍼스 5.6의 우회 응답이 발생하면 실제 답변을 만든 모델 ID를 로그에 남겨 두는 편이 안전합니다.</p><p>아스트라 역시 외부 문서에 숨은 악성 명령을 섞는 프롬프트 인젝션(Prompt Injection) 방어가 까다로운 환경에서 약해질 수 있어, 외부 파일은 사전 검증을 거쳐 넘기세요.</p>\n\n<figure class=\"wp-block-image aligncenter size-full\"><img src=\"/images/blog/cards/gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide/card-02-checklist.png\" loading=\"lazy\" alt=\"클로드 초기화권 사용, 연말 2배 기간 집중, API 추론 강도 분리를 정리한 3단계 체크리스트 카드\" /><figcaption class=\"wp-element-caption\">요약 카드 2 · 연말 혜택 손해 없이 쓰는 3단계</figcaption></figure>\n\n<h2 id=\"section-5\" class=\"piwalla-h2\">5. 구독자와 개발자의 연말 활용 3단계</h2><p>두 도구를 동시에 결제 중이거나 API 전환을 고민한다면 아래 3단계 순서로 움직이는 편이 손실이 적습니다.</p><ol><li><strong>12월 25일 전 초기화권 먼저 사용</strong>: 클로드 유료 계정이면 한국 시간 12월 25일 오후 4시 59분 전에 사용량(Usage) 화면에서 초기화권을 실행하세요.</li><li><strong>1월 4일 전까지 2배 기간 작업 집중</strong>: 한국 시간 1월 4일 오전 9시 전까지 밀린 코드 정리와 Claude Code 작업을 오퍼스 5.6에 먼저 배정하세요.</li><li><strong>API 추론 강도와 특화 작업 분리</strong>: 일상 개발은 작업당 $2.20인 오퍼스 5.6 High부터 시험하고, 음성·영상 직접 이해나 24시간 지속 작업·과학 계산은 GPT-6.3 아스트라에 맡기세요.</li></ol><p>연말 혜택이 끝나면 가격표보다 내 업무의 완료율과 실제 청구 금액을 비교해 주력 모델을 정하세요.</p><p>영상·콘텐츠 분야 AI 자동화 사례는 <a href=\"/비디오-유즈-ai-영상-편집-쓰면-맥북으로-자동화가-가능/\">비디오 유즈 AI 영상 편집 자동화 정리</a>에서도 함께 확인하세요.</p><aside class=\"yd-sources\"><strong>참고 출처</strong><ul><li><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI — Introducing GPT-6.3 Astra</a></li><li><a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI API Docs — GPT-6.3 Astra Model</a></li><li><a href=\"https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt\" target=\"_blank\" rel=\"noopener noreferrer\">OpenAI Help Center — GPT-6 and other models in ChatGPT</a></li><li><a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></li><li><a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Platform Docs — API Pricing</a></li><li><a href=\"https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Help Center — Holiday 2026 usage promotion</a></li><li><a href=\"https://artificialanalysis.ai/models/comparisons/claude-opus-5-6-vs-gpt-6-3-astra\" target=\"_blank\" rel=\"noopener noreferrer\">Artificial Analysis — Claude Opus 5.6 vs GPT-6.3 Astra</a></li><li><a href=\"https://arcprize.org/results/anthropic-claude-opus-5-6\" target=\"_blank\" rel=\"noopener noreferrer\">ARC Prize Foundation — Claude Opus 5.6</a></li><li><a href=\"https://arcprize.org/results/openai-gpt-6-3-astra\" target=\"_blank\" rel=\"noopener noreferrer\">ARC Prize Foundation — GPT-6.3 Astra</a></li></ul></aside>"
+}

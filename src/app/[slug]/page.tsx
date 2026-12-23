@@ -88,12 +88,31 @@ export default async function PostDetailPage({ params }: PostPageProps) {
     },
   };
 
+  const faqJsonLd =
+    post.faqs && post.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: post.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+          })),
+        }
+      : null;
+
   return (
     <div className="bg-[#F7F5F0] pt-12 pb-24 md:pt-16">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
+      {faqJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
 
       <div className="mx-auto max-w-6xl px-6">
         {/* Top Breadcrumb Bar */}
@@ -164,6 +183,29 @@ export default async function PostDetailPage({ params }: PostPageProps) {
               className="piwalla-prose mt-10"
               dangerouslySetInnerHTML={{ __html: post.contentHtml }}
             />
+
+            {post.faqs && post.faqs.length > 0 && (
+              <section
+                aria-label="자주 묻는 질문"
+                className="mt-12 border-t border-[#141413]/14 pt-8"
+              >
+                <h2 className="text-lg font-bold tracking-[-0.02em] text-[#141413]">
+                  자주 묻는 질문
+                </h2>
+                <dl className="mt-5 divide-y divide-[#141413]/12 border-y border-[#141413]/12">
+                  {post.faqs.map((faq) => (
+                    <div key={faq.question} className="py-4">
+                      <dt className="text-sm font-bold text-[#141413] sm:text-base">
+                        Q. {faq.question}
+                      </dt>
+                      <dd className="mt-2 text-sm leading-relaxed text-[#52504B]">
+                        {faq.answer}
+                      </dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+            )}
 
             {/* AdSense Bottom Unit (piwalla-insight) */}
             <AdSenseSlot

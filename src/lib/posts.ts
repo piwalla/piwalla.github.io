@@ -33,6 +33,7 @@ export interface PostDetail extends PostSummary {
   charCount: number;
   headings: Heading[];
   contentHtml: string;
+  faqs?: { question: string; answer: string }[];
 }
 
 const POSTS_JSON_DIR = path.join(process.cwd(), 'content', 'posts');

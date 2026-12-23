@@ -1,5 +1,39 @@
 [
   {
+    "id": 901,
+    "title": "GPT-6.3 아스트라와 오퍼스 5.6, 연말에 뭘 써야 본전일까?",
+    "date": "2026-12-23",
+    "slug": "gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide",
+    "categories": [
+      {
+        "slug": "ai-tech",
+        "name": "AI Tech"
+      }
+    ],
+    "tags": [
+      {
+        "slug": "gpt-6-3-astra",
+        "name": "GPT-6.3 아스트라"
+      },
+      {
+        "slug": "claude-opus-5-6",
+        "name": "클로드 오퍼스 5.6"
+      },
+      {
+        "slug": "ai-pricing",
+        "name": "AI 요금 비교"
+      },
+      {
+        "slug": "ai-benchmarks",
+        "name": "AI 벤치마크"
+      }
+    ],
+    "thumbnail": "/images/blog/cards/gpt-6-3-astra-vs-claude-opus-5-6-year-end-guide/cover.png",
+    "thumbnailFallbackUrl": "",
+    "excerpt": "2026년 12월 출시된 GPT-6.3 아스트라와 클로드 오퍼스 5.6의 API 요금, 독립 평가 점수, 연말 사용량 혜택을 정리했습니다. 구독자와 개발자가 예산 낭비 없이 모델을 나눠 쓰는 기준을 알려 드립니다.",
+    "readingTime": 6
+  },
+  {
     "id": 884,
     "title": "젠슨황이 예측한 AI 대체 가능성",
     "date": "2026-05-12",
