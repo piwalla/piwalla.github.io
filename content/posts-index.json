@@ -1,5 +1,39 @@
 [
   {
+    "id": 902,
+    "title": "AI 에이전트 쓸수록 일이 늘어난다면 2027년 자동화는 무엇부터 맡길까?",
+    "date": "2026-12-28",
+    "slug": "ai-agent-automation-priority-2027",
+    "categories": [
+      {
+        "slug": "ai-tech",
+        "name": "AI Tech"
+      }
+    ],
+    "tags": [
+      {
+        "slug": "ai-agent",
+        "name": "AI 에이전트"
+      },
+      {
+        "slug": "workflow-automation",
+        "name": "업무 자동화"
+      },
+      {
+        "slug": "productivity",
+        "name": "생산성"
+      },
+      {
+        "slug": "ai-workflow",
+        "name": "워크플로우"
+      }
+    ],
+    "thumbnail": "/images/blog/cards/ai-agent-automation-priority-2027/cover.png",
+    "thumbnailFallbackUrl": "",
+    "excerpt": "AI 에이전트를 여러 개 붙여도 확인과 수정 시간이 늘어나는 이유를 맥킨지·가트너·하버드 비즈니스 리뷰 조사로 짚었습니다. 2027년에 먼저 맡길 정형 업무와 사람이 남겨둘 일의 기준을 정리합니다.",
+    "readingTime": 5
+  },
+  {
     "id": 901,
     "title": "GPT-6.3 아스트라와 오퍼스 5.6, 연말에 뭘 써야 본전일까?",
     "date": "2026-12-23",
