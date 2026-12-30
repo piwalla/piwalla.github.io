@@ -1,5 +1,39 @@
 [
   {
+    "id": 903,
+    "title": "클로드 배제 라이선스 확산, 내 오픈소스 프로젝트도 영향 받을까?",
+    "date": "2026-12-30",
+    "slug": "mitnc-no-claude-license-open-source-impact",
+    "categories": [
+      {
+        "slug": "ai-tech",
+        "name": "AI Tech"
+      }
+    ],
+    "tags": [
+      {
+        "slug": "open-source",
+        "name": "오픈소스"
+      },
+      {
+        "slug": "mitnc",
+        "name": "MITNC"
+      },
+      {
+        "slug": "anthropic",
+        "name": "앤트로픽"
+      },
+      {
+        "slug": "claude-opus-5-6",
+        "name": "클로드 오퍼스 5.6"
+      }
+    ],
+    "thumbnail": "/images/blog/cards/mitnc-no-claude-license-open-source-impact/cover.png",
+    "thumbnailFallbackUrl": "",
+    "excerpt": "앤트로픽의 외부 LLM 연구 제한 발표 뒤 특정 AI 기업을 배제하는 MITNC 라이선스가 8일 만에 21배 급증했습니다. 일반 오픈소스와의 차이, 실제 영향 범위, 지금 점검할 세 가지 단계를 정리합니다.",
+    "readingTime": 5
+  },
+  {
     "id": 902,
     "title": "AI 에이전트 쓸수록 일이 늘어난다면 2027년 자동화는 무엇부터 맡길까?",
     "date": "2026-12-28",
