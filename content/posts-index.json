@@ -1,5 +1,39 @@
 [
   {
+    "id": 904,
+    "title": "AI 코딩 샌드박스 해킹, 내 깃허브 코드와 API 키는 안전할까?",
+    "date": "2027-01-02",
+    "slug": "mistral-vibe-sandbox-breach-github-api-key-security",
+    "categories": [
+      {
+        "slug": "ai-tech",
+        "name": "AI Tech"
+      }
+    ],
+    "tags": [
+      {
+        "slug": "ai-security",
+        "name": "AI 보안"
+      },
+      {
+        "slug": "ai-hacking",
+        "name": "AI 해킹"
+      },
+      {
+        "slug": "mistral-vibe",
+        "name": "미스트랄 Vibe"
+      },
+      {
+        "slug": "github-token",
+        "name": "깃허브 토큰"
+      }
+    ],
+    "thumbnail": "/images/blog/cards/mistral-vibe-sandbox-breach-github-api-key-security/cover.png",
+    "thumbnailFallbackUrl": "",
+    "excerpt": "미스트랄의 AI 코딩 샌드박스 해킹 사고로 깃허브 코드와 API 키 노출 우려가 커졌습니다. 공격 약 7주 뒤 통지와 깃허브 7일 로그 보관의 한계를 함께 짚어 봅니다. AI 코딩 도구를 안전하게 쓰는 세 단계 점검 기준을 정리합니다.",
+    "readingTime": 5
+  },
+  {
     "id": 903,
     "title": "클로드 배제 라이선스 확산, 내 오픈소스 프로젝트도 영향 받을까?",
     "date": "2026-12-30",

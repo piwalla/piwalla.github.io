@@ -1,0 +1,75 @@
+{
+  "id": 904,
+  "title": "AI 코딩 샌드박스 해킹, 내 깃허브 코드와 API 키는 안전할까?",
+  "date": "2027-01-02",
+  "dateTime": "2027-01-02 15:00:40",
+  "slug": "mistral-vibe-sandbox-breach-github-api-key-security",
+  "slugEncoded": "mistral-vibe-sandbox-breach-github-api-key-security",
+  "originalLink": "https://piwalla.com/mistral-vibe-sandbox-breach-github-api-key-security/",
+  "categories": [
+    {
+      "slug": "ai-tech",
+      "name": "AI Tech"
+    }
+  ],
+  "tags": [
+    {
+      "slug": "ai-security",
+      "name": "AI 보안"
+    },
+    {
+      "slug": "ai-hacking",
+      "name": "AI 해킹"
+    },
+    {
+      "slug": "mistral-vibe",
+      "name": "미스트랄 Vibe"
+    },
+    {
+      "slug": "github-token",
+      "name": "깃허브 토큰"
+    }
+  ],
+  "thumbnail": "/images/blog/cards/mistral-vibe-sandbox-breach-github-api-key-security/cover.png",
+  "thumbnailFallbackUrl": "",
+  "excerpt": "미스트랄의 AI 코딩 샌드박스 해킹 사고로 깃허브 코드와 API 키 노출 우려가 커졌습니다. 공격 약 7주 뒤 통지와 깃허브 7일 로그 보관의 한계를 함께 짚어 봅니다. AI 코딩 도구를 안전하게 쓰는 세 단계 점검 기준을 정리합니다.",
+  "readingTime": 5,
+  "charCount": 2471,
+  "headings": [
+    {
+      "id": "section-1",
+      "level": 2,
+      "text": "1. AI 코딩 샌드박스에 무엇이 담겨 있었나"
+    },
+    {
+      "id": "section-2",
+      "level": 2,
+      "text": "2. 50일 뒤 통지가 더 큰 문제가 된 이유"
+    },
+    {
+      "id": "section-3",
+      "level": 2,
+      "text": "3. 요즘 AI 활용 해킹이 개발 환경을 노리는 흐름"
+    },
+    {
+      "id": "section-4",
+      "level": 2,
+      "text": "4. 내 코드와 API 키를 지키는 3단계 점검"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "미스트랄 Vibe를 11월 4일 이후에만 썼다면 안전한가요?",
+      "answer": "미스트랄 통지에 따르면 2026년 11월 3일과 4일에 생성되어 공격 당시 활성 상태였던 일부 샌드박스만 대상이며, 11월 4일 이후 공유한 정보는 영향이 없다고 밝혔습니다."
+    },
+    {
+      "question": "샌드박스를 삭제했는데도 API 키를 바꿔야 하나요?",
+      "answer": "바꿔야 합니다. 샌드박스 환경이 폐기돼도 이미 복사된 외부 API 키와 토큰은 해당 서비스에서 직접 폐기하기 전까지 계속 작동합니다."
+    },
+    {
+      "question": "깃허브 로그만 확인하면 코드가 유출됐는지 알 수 있나요?",
+      "answer": "알기 어렵습니다. 깃허브 엔터프라이즈 클라우드에서 Git 복제·푸시 기록은 7일만 보관되고, 샌드박스 내부에 이미 복제된 파일을 복사한 행위는 깃허브에 기록되지 않습니다."
+    }
+  ],
+  "contentHtml": "<p>최근 AI를 앞세운 해킹 공격이 서비스 화면보다 개발과 테스트 환경을 먼저 노립니다.</p><p>프랑스 AI 기업 미스트랄의 코딩 샌드박스 침해 사고는 이 위험이 현실임을 보여 줍니다.</p><aside class=\"yd-summary\"><strong>핵심 3줄 요약</strong><ul><li>미스트랄의 영향 범위: 2026년 11월 3일과 4일 활성 상태였던 일부 Vibe 클라우드 샌드박스가 무단 접근 대상이 됐습니다.</li><li>사후 확인의 한계: 통지는 12월 24일에 이뤄졌고 깃허브 Git 이벤트 로그는 7일만 남아 클론 흔적을 확인하기 어렵습니다.</li><li>현업 방어 기준: 운영 API 키와 영구 토큰은 샌드박스에서 분리하고, 의심 시 바로 폐기 뒤 재발급해야 합니다.</li></ul></aside><h2 id=\"section-1\" class=\"piwalla-h2\">1. AI 코딩 샌드박스에 무엇이 담겨 있었나</h2><p>미스트랄은 2026년 11월 3일과 4일에 생성된 일부 Vibe 샌드박스에 무단 접근이 있었다고 밝혔습니다.</p><p>대상 제품은 코딩 에이전트인 Vibe Code와 업무 보조 에이전트인 Vibe Work입니다.</p><table><thead><tr><th>항목</th><th>샌드박스 저장 여부</th><th>위험 수준</th><th>확인 기준</th></tr></thead><tbody><tr><td>내 컴퓨터 파일</td><td>접근 차단 (격리 환경)</td><td>낮음</td><td><a href=\"https://docs.mistral.ai/vibe/code/web/sandbox-environment\" target=\"_blank\" rel=\"noopener noreferrer\">공식 문서</a> 격리 기준 확인</td></tr><tr><td>연동된 깃허브 코드</td><td>복제본 임시 저장</td><td>높음</td><td>복제 시점 로그 만료 여부 확인</td></tr><tr><td>업로드 파일·세션 이력</td><td>작업 중 포함 가능</td><td>높음</td><td>11월 3~4일 입력 자료 점검</td></tr><tr><td>깃허브 앱 토큰</td><td>세션 내 기본 제공</td><td>주의</td><td>저장소 권한과 보호 규칙 점검</td></tr><tr><td>외부 API 키·비밀값</td><td>사용자가 입력 시 노출</td><td>매우 높음</td><td>외부 서비스에서 폐기 후 재발급</td></tr></tbody></table>\n\n<figure class=\"wp-block-image aligncenter size-full\"><img src=\"/images/blog/cards/mistral-vibe-sandbox-breach-github-api-key-security/card-01-table.png\" loading=\"lazy\" alt=\"AI 코딩 샌드박스 해킹, 내 깃허브 코드와 API 키는 안전할까? 요약 카드 1\" /><figcaption class=\"wp-element-caption\">요약 카드 1 · 샌드박스에 둔 정보, 해킹 시 안전한가?</figcaption></figure><p>미스트랄은 각 환경에 어떤 데이터가 있었고 무엇이 복사됐는지 정확히 확인할 수 없다고 적었습니다.</p><p>공식 문서상 샌드박스는 내 컴퓨터에 닿지 않지만, 선택한 깃허브 저장소 토큰은 세션 안에 들어 있습니다.</p><h2 id=\"section-2\" class=\"piwalla-h2\">2. 50일 뒤 통지가 더 큰 문제가 된 이유</h2><p>이번 사고에서 눈여겨볼 점은 공격 시점과 고객 통지 시점 사이의 긴 공백입니다.</p><p>탈취된 시스템 자격증명 차단과 환경 폐기는 수 시간 안에 끝났지만, 통지는 약 7주 뒤였습니다.</p><ul><li>11월 3일~4일: 탈취된 시스템 자격증명으로 활성 상태 샌드박스 일부에 무단 접근이 발생했습니다.</li><li>12월 24일: 미스트랄이 피해 고객에게 이메일을 보내 자격증명 교체를 권고했습니다.</li><li>12월 27일: 미스트랄이 언론을 통해 침해 사실을 공식 확인했으나, <a href=\"https://docs.mistral.ai/resources/security-advisories\" target=\"_blank\" rel=\"noopener noreferrer\">보안 권고 페이지</a>에는 별도 공지가 없었습니다.</li></ul><p>이 공백 때문에 사후 조사가 쉽지 않습니다. <a href=\"https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise\" target=\"_blank\" rel=\"noopener noreferrer\">깃허브 엔터프라이즈 클라우드 감사 로그</a>는 일반 기록을 180일 보관합니다.</p><p>하지만 복제나 푸시 같은 Git 이벤트는 7일만 남습니다. 11월 초 기록은 통지 약 6주 전에 이미 지워졌습니다.</p><aside class=\"yd-callout\"><strong>주의: 샌드박스가 닫혀도 키는 살아 있습니다</strong><p>작업 공간을 삭제해도 외부에 발급된 API 키와 토큰은 계속 작동합니다. 의심되는 키는 바로 폐기하고 새로 발급해야 합니다.</p></aside><h2 id=\"section-3\" class=\"piwalla-h2\">3. 요즘 AI 활용 해킹이 개발 환경을 노리는 흐름</h2><p>미스트랄이 올해 보안 사고를 알린 것은 처음이 아닙니다. 5월에도 PyPI 공급망 공격(MAI-2026-002)으로 보안 권고를 냈습니다.</p><p>다른 기업을 노린 AI 활용 해킹도 빠르게 늘고 있습니다. 11월 React2Keys 공격은 10일 만에 자격증명 5만 개 이상을 빼냈습니다.</p><p>공격자는 최소 1만 9,000대 서버에서 훔친 키가 쓸 만한지 AI 서비스로 자동 확인했습니다. 클라우드플레어도 12월 이후 사고 대응 요청이 3,000% 늘었다고 전했습니다.</p><p>1인 사업자나 소규모 팀일수록 AI 자동화 도구를 많이 씁니다. <a href=\"/blog\">파이왈라 블로그</a>에서 자동화 우선순위와 보안 관련 글을 함께 확인하세요.</p>\n\n<figure class=\"wp-block-image aligncenter size-full\"><img src=\"/images/blog/cards/mistral-vibe-sandbox-breach-github-api-key-security/card-02-checklist.png\" loading=\"lazy\" alt=\"AI 코딩 샌드박스 해킹, 내 깃허브 코드와 API 키는 안전할까? 체크리스트 카드 2\" /><figcaption class=\"wp-element-caption\">요약 카드 2 · AI 코딩 도구 키 분리 3단계 점검</figcaption></figure>\n\n<h2 id=\"section-4\" class=\"piwalla-h2\">4. 내 코드와 API 키를 지키는 3단계 점검</h2><p>이제 AI 코딩 도구는 코드만 대신 짜지 않고 저장소와 키를 직접 다룹니다. 다음 세 단계로 업무 환경을 점검하세요.</p><ol><li>연동 기록과 토큰 찾기: 11월 3일~4일 Vibe 세션 사용 여부와 깃허브 앱에 열린 저장소 권한 목록을 확인하세요.</li><li>키 재발급과 권한 축소: 운영 API 키와 영구 토큰을 먼저 폐기하고, 꼭 필요한 저장소만 읽기 전용으로 분리하세요.</li><li>로그 보관과 분리 원칙: 감사 로그를 외부 저장소로 스트리밍하고, 샌드박스에는 만료 시간이 짧은 임시 키만 넣으세요.</li></ol><p>자동화 흐름과 보안 기준을 함께 잡아야 피해를 막습니다. 도구 설계가 막막하다면 <a href=\"/services\">파이왈라 AI 서비스 소개</a>와 <a href=\"/\">파이왈라 홈</a>을 참고하세요.</p>\n\n<aside class=\"yd-sources\"><strong>참고 출처</strong><ul><li><a href=\"https://enterpriseai.economictimes.indiatimes.com/news/industry/french-ai-startup-mistral-suffers-security-breach-affecting-its-coding-workspaces/137104390\" target=\"_blank\" rel=\"noopener noreferrer\">ET Enterprise AI - French AI startup Mistral suffers security breach affecting its coding workspaces</a></li><li><a href=\"https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html\" target=\"_blank\" rel=\"noopener noreferrer\">The Hacker News - Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</a></li><li><a href=\"https://docs.mistral.ai/vibe/code/web/sandbox-environment\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral Documentation - Vibe Code Web Sandbox environment</a></li><li><a href=\"https://docs.mistral.ai/resources/security-advisories\" target=\"_blank\" rel=\"noopener noreferrer\">Mistral Documentation - Security advisories</a></li><li><a href=\"https://docs.github.com/en/enterprise-cloud@latest/admin/monitoring-activity-in-your-enterprise/reviewing-audit-logs-for-your-enterprise\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub Enterprise Cloud Docs - Reviewing the audit log for your enterprise</a></li></ul></aside>"
+}
